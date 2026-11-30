@@ -1,0 +1,7 @@
+router,chosen_lambda,mean_auc,accuracy,cost_vs_best_model,hard_accuracy,most_picked,group
+gbdt_query_seed0,0.0609,0.7209986045061209,0.8267781,0.776846270033283,0.28294572,gpt-4-1106-preview 68%,gbdt:query
+gbdt_query_seed1,0.0638,0.7213196767365742,0.826367,0.7725821982810473,0.27131784,gpt-4-1106-preview 67%,gbdt:query
+gbdt_query_seed2,0.0595,0.721143291859009,0.83006716,0.7806142269725849,0.2974806,gpt-4-1106-preview 68%,gbdt:query
+random_seed0,,0.5,0.55474854,0.25545206915910335,0.22868218,gpt-3.5-turbo-1106 10%,random
+random_seed1,,0.5,0.5488557,0.24964206204135644,0.25484496,claude-instant-v1 10%,random
+random_seed2,,0.5,0.5552967,0.25040670070709636,0.249031,claude-v1 10%,random

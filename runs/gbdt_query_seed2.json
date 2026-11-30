@@ -1,0 +1,10 @@
+{
+ "run": "gbdt_query_seed2",
+ "arch": "gbdt",
+ "condition": "query",
+ "seed": 2,
+ "best_val_loss": 0.5328656435012817,
+ "train_minutes": 0.32581460078557334,
+ "latency_ms": 9.10649800003739,
+ "median_tokens": null
+}

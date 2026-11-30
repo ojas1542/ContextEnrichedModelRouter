@@ -1,0 +1,2 @@
+gbdt:query vs random [all]: +0.275  95% CI [+0.266, +0.283]
+gbdt:query vs random [hard]: +0.040  95% CI [+0.010, +0.069]

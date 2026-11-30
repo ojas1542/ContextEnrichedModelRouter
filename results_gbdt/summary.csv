@@ -1,0 +1,5 @@
+,mean_auc,mean_auc,accuracy,accuracy,cost_vs_best_model,cost_vs_best_model,hard_accuracy,hard_accuracy
+,mean,std,mean,std,mean,std,mean,std
+group,,,,,,,,
+gbdt:query,0.721,0.0,0.828,0.002,0.777,0.004,0.284,0.013
+random,0.5,0.0,0.553,0.004,0.252,0.003,0.244,0.014
